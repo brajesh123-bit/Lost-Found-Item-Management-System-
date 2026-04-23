@@ -185,7 +185,7 @@ function DashboardPage() {
               <ItemCard
                 key={item._id}
                 item={item}
-                currentUserId={currentUser?.id}
+                currentUserId={currentUser?._id || currentUser?.id}
                 onEdit={handleEdit}
                 onDelete={handleDelete}
               />
